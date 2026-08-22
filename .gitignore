@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OSMnx cache
+cache/
+
+# Large/raw data files
+*.tif
+*.tiff
+
+# System files
+.DS_Store
+Thumbs.db
