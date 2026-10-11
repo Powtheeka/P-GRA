@@ -1,0 +1,25 @@
+GNN DATASET INFORMATION
+=======================
+
+Node features:
+- latitude
+- longitude
+- street_count
+- elevation
+
+Edge features:
+- length
+- terrain_difficulty
+- traffic_proxy
+- safety_proxy
+- crowd_density_proxy
+
+Target:
+- personalized_edge_cost
+
+Scenario split:
+- Training: 480
+- Validation: 60
+- Test: 60
+
+Random seed: 42
