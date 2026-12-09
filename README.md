@@ -102,17 +102,13 @@ The five-fold validation results demonstrate the model's performance in predicti
 
  Project Structure
 
-
-P-GRA/
-│
-├── data/          # Dataset and processed features
-├── graphs/        # Constructed road network graphs
-├── outputs/       # Model outputs and results
-├── scripts/       # Data processing and model scripts
-│
-├── .gitignore
-├── README.md
-└── OSMnx.docx
+- **data/** – Contains datasets and processed features.
+- **graphs/** – Stores constructed road network graphs.
+- **outputs/** – Contains model outputs and generated results.
+- **scripts/** – Contains Python scripts for data processing and model implementation.
+- **.gitignore** – Specifies files and folders excluded from Git tracking.
+- **README.md** – Project documentation.
+- **OSMnx.docx** – OSMnx-related documentation.
 
 
 ## Future Enhancements
